@@ -1,1 +1,5 @@
+# Device info
 ro.product.odm.name=OPD2415IN
+
+# Key attestation
+ro.product.name_for_attestation=OPD2415IN
