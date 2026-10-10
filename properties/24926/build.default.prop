@@ -7,5 +7,10 @@ ro.product.odm.name=OPD2413
 ro.product.odm.model=OPD2413
 ro.vendor.oplus.regionmark=CN
 
+# Key attestation
+ro.product.device_for_attestation=OP615EL1
+ro.product.model_for_attestation=OPD2413
+ro.product.name_for_attestation=OPD2413
+
 # USB
 vendor.usb.product_string=OnePlus Pad 2 Pro
