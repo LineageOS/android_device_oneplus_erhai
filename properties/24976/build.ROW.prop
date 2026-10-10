@@ -1,2 +1,6 @@
+# Device info
 ro.product.odm.name=OPD2415
 ro.vendor.oplus.regionmark=ROW
+
+# Key attestation
+ro.product.name_for_attestation=OPD2415

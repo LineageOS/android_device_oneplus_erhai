@@ -1,2 +1,6 @@
+# Device info
 ro.product.odm.name=OPD2415EEA
 ro.vendor.oplus.regionmark=EUEX
+
+# Key attestation
+ro.product.name_for_attestation=OPD2415EEA
