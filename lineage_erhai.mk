@@ -25,6 +25,7 @@ PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="qssi_64-user 17 CP2A.260605.016 1793807032995 release-keys" \
     BuildFingerprint=OnePlus/OPD2415EEA/OP6190L1:17/AP3A.240617.008/V.R4T3.30012fe-92ec34-9340b0:user/release-keys \
+    BuildSystemFingerprint="qti/qssi_64/qssi_64:17/CP2A.260605.016/1793807032995:user/release-keys" \
     DeviceName=OP6190L1 \
     DeviceProduct=OPD2415 \
     SystemDevice=OP6190L1 \
