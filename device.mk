@@ -17,8 +17,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/default_volume_tables.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default_volume_tables.xml
 
 # Boot animation
-TARGET_SCREEN_HEIGHT := 3392
-TARGET_SCREEN_WIDTH := 2400
+TARGET_SCREEN_HEIGHT := 2400
+TARGET_SCREEN_WIDTH := 3392
 
 # Carrier
 PRODUCT_VENDOR_PROPERTIES += \
